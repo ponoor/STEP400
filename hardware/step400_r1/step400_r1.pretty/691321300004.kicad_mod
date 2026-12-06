@@ -5,71 +5,119 @@
 	(layer "F.Cu")
 	(descr "WR-TBL Serie 321 - 3.81mm Vertical PCB Header, 4 Pins")
 	(property "Reference" "REF**"
-		(at -2.8274 -5.3793)
+		(at -2.8274 -5.3793 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(effects (font (size 1.27 1.27) (thickness 0.1016)) (justify left bottom))
+		(uuid "3068aef7-6d7a-4a08-851f-ea157b18da00")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
 	)
 	(property "Value" "691321300004"
-		(at -3.5774 4.3474)
+		(at -3.5774 4.3474 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(effects (font (size 1.27 1.27) (thickness 0.1016)) (justify left bottom))
+		(uuid "a2399d4b-90fb-4e13-8940-dfe2f22bbd84")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
 	)
 	(property "Datasheet" ""
-		(at 0 0)
+		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(effects (font (size 1.27 1.27)))
+		(uuid "6b23cf60-716b-400b-a6bb-fe302f3d526c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
 	)
 	(property "Description" ""
-		(at 0 0)
+		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(effects (font (size 1.27 1.27)))
+		(uuid "bffd884b-6eb1-4020-b4d4-d7317906b8f9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
 	)
-	(duplicate_pad_numbers_are_jumpers no)
 	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -8.215 -4.4)
 		(end -8.215 2.8)
-		(stroke (width 0.127) (type solid))
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
 		(layer "F.SilkS")
+		(uuid "4c1adfb6-5058-4333-b137-aafed5919972")
 	)
 	(fp_line
 		(start -8.215 2.8)
 		(end 8.215 2.8)
-		(stroke (width 0.127) (type solid))
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
 		(layer "F.SilkS")
+		(uuid "5a902893-21f0-4989-8ddd-a4ff4b812183")
 	)
 	(fp_line
 		(start 8.215 -4.4)
 		(end -8.215 -4.4)
-		(stroke (width 0.127) (type solid))
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
 		(layer "F.SilkS")
+		(uuid "bb5700c2-bc3e-46ed-bb2b-37dc08b5087b")
 	)
 	(fp_line
 		(start 8.215 2.8)
 		(end 8.215 -4.4)
-		(stroke (width 0.127) (type solid))
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
 		(layer "F.SilkS")
+		(uuid "1569c0f0-59c5-40ac-a410-bb45458f6cfd")
 	)
 	(fp_poly
 		(pts
-			(xy 8.5285 3.1135)
-			(xy -8.5285 3.1135)
-			(xy -8.5285 -4.7135)
-			(xy 8.5285 -4.7135)
+			(xy 8.5285 3.1135) (xy -8.5285 3.1135) (xy -8.5285 -4.7135) (xy 8.5285 -4.7135)
 		)
-		(stroke (width 0) (type default))
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(fill yes)
 		(layer "F.CrtYd")
+		(uuid "e5872427-b87b-4a70-81a5-dff46cd33805")
 	)
 	(fp_text user "1"
-		(at -6.25 2.5)
+		(at -6.25 2.5 0)
 		(unlocked yes)
 		(layer "Cmts.User")
-		(effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+		(uuid "4c7d90d3-a905-4968-8b10-9ba7ecaf22a0")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
 	)
 	(pad "1" thru_hole circle
 		(at -5.715 0)
@@ -79,6 +127,7 @@
 		(remove_unused_layers no)
 		(solder_mask_margin 0.0508)
 		(thermal_bridge_angle 0)
+		(uuid "a74f0d63-0f75-47e7-b2f0-f59662b481a5")
 	)
 	(pad "2" thru_hole circle
 		(at -1.905 0)
@@ -88,6 +137,7 @@
 		(remove_unused_layers no)
 		(solder_mask_margin 0.0508)
 		(thermal_bridge_angle 0)
+		(uuid "64b5fb5b-cdba-411e-b3fd-a10e33975d79")
 	)
 	(pad "3" thru_hole circle
 		(at 1.905 0)
@@ -97,6 +147,7 @@
 		(remove_unused_layers no)
 		(solder_mask_margin 0.0508)
 		(thermal_bridge_angle 0)
+		(uuid "51728218-822e-4592-aeef-92a20f9a4e39")
 	)
 	(pad "4" thru_hole circle
 		(at 5.715 0)
@@ -106,6 +157,18 @@
 		(remove_unused_layers no)
 		(solder_mask_margin 0.0508)
 		(thermal_bridge_angle 0)
+		(uuid "bcd38757-cf66-40eb-9abd-e7b090f1ee72")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/step400_r1.3dshapes/Kangnex_WJ15EDGVC-3.81-4P.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
