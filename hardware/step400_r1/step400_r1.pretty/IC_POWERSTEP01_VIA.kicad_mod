@@ -2383,4 +2383,15 @@
 		(thermal_bridge_angle 0)
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/step400_r1.3dshapes/ST_POWERSTEP01.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
