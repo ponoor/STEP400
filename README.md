@@ -62,13 +62,28 @@ Design files for the current hardware revision (r1).
 | `step400_r1.0.0_BOM.csv` | Bill of materials for r1.0.0 |
 | `brakeBoard.sch`, `brakeBoard.brd` | Electromagnetic brake board (Autodesk EAGLE) |
 | `brakeBoard_schematic.pdf`, `brakeBoard_BOM.csv` | Brake board schematic and bill of materials |
+| `step400_r1_3d.step` | 3D model (STEP) of the assembled r1 board (see below) |
 | `step400_r1/` | KiCad project imported from the EAGLE r1 files (see below) |
 
 #### KiCad migration (work in progress)
 
 We are moving the hardware design from EAGLE to KiCad for the next revision. `hardware/step400_r1/` holds the r1 design imported into KiCad 10, along with a footprint library (`step400_r1.pretty`) exported from the board.
 
-The connectivity and footprints of this KiCad project have been checked against the EAGLE files. However, it is kept as a **reference for future work**, not as manufacturing data. The PCB still carries leftovers from the import (an unconsolidated layer stack, missing keepout areas, default design rules), so use the EAGLE files or the PDFs above if you need the exact r1 design.
+The connectivity and footprints of this KiCad project have been checked against the EAGLE files. However, it is kept as a **reference for future work**, not as manufacturing data. The PCB still carries leftovers from the import (missing keepout areas, default design rules, reference designators on the silkscreen), so use the EAGLE files or the PDFs above if you need the exact r1 design.
+
+For the 3D model, the board was prepared as follows: the production rails were removed, the footprints are linked to `step400_r1.pretty` with 3D models assigned, and the parts that are not mounted are marked DNP.
+
+#### 3D model
+
+**[`hardware/step400_r1_3d.step`](hardware/step400_r1_3d.step)** is a STEP model of the assembled STEP400 r1 board, intended for designing enclosures, mounting plates and jigs. It can be opened in most mechanical CAD tools (Fusion, SolidWorks, FreeCAD, etc.).
+
+- The board outline is 120 × 84 mm, without the production rails. For the mounting holes, see `step400_r1_dimension.pdf`.
+- All mounted parts are included. Parts that are not mounted on production boards (J8, R35, R36, CN7, CN8, CN11, CN12) and mating plugs are not.
+- The part models come from the KiCad standard library, and, for the parts it does not cover (connectors, terminal blocks, Ethernet jack, DC jack, microSD slot, switches, electrolytic capacitors, powerSTEP01, etc.), from [`step400_r1/step400_r1.3dshapes/`](hardware/step400_r1/step400_r1.3dshapes/).
+- The models in `step400_r1.3dshapes/` were made from the manufacturers' datasheets, not by measuring actual parts. Outer dimensions and pin positions follow the datasheets, but hidden details are simplified. Please check critical dimensions against the datasheets and an actual board.
+- The board model was exported from the KiCad project with `kicad-cli pcb export step --no-dnp --subst-models` (KiCad 10).
+
+The part models are licensed under CC-BY-SA 4.0 with the same exception as the KiCad libraries: files generated from a design that uses them, such as this board model, are not bound by that license. See [`step400_r1.3dshapes/README.md`](hardware/step400_r1/step400_r1.3dshapes/README.md). The scripts that generate the models are in [ponoor/STEP400mk2](https://github.com/ponoor/STEP400mk2/tree/main/tools/3d-models).
 
 ### `configTool/`
 
